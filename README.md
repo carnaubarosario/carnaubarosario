@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36269481/README.md)
 # Olá, eu sou o Lucca 👋
 
 **Analista de BI e Dados** em Maceió, AL, disponível para trabalho remoto.
